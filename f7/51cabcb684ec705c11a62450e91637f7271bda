@@ -1,0 +1,60 @@
+extension/opampcustommessages/custom_messages.go
+  5b7dc45735108b3d 7-11,70,72-102
+extension/opampextension/opamp_agent.go
+  5b7dc45735108b3d 155,280-285
+extension/opampextension/registry_test.go
+  5b7dc45735108b3d 150-209
+extension/opampextension/registry.go
+  5b7dc45735108b3d 29,40,83-117,213,216,219,222-232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "f751cabcb684ec705c11a62450e91637f7271bda",
+  "prompts": {
+    "5b7dc45735108b3d": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "nutritious-shell",
+        "model": "unknown"
+      },
+      "human_author": "Juande Manjon",
+      "messages": [],
+      "total_additions": 405,
+      "total_deletions": 91,
+      "accepted_lines": 309,
+      "overriden_lines": 5
+    },
+    "5ee0679f24b1872d": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "tidy-wallaby",
+        "model": "unknown"
+      },
+      "human_author": "Juande Manjon",
+      "messages": [],
+      "total_additions": 441,
+      "total_deletions": 10,
+      "accepted_lines": 431,
+      "overriden_lines": 0
+    },
+    "cd281f870f651d21": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "probable-hardcover",
+        "model": "unknown"
+      },
+      "human_author": "Juande Manjon",
+      "messages": [],
+      "total_additions": 60,
+      "total_deletions": 0,
+      "accepted_lines": 60,
+      "overriden_lines": 0
+    }
+  },
+  "humans": {
+    "h_8383f1bce7b34b": {
+      "author": "Juande Manjon"
+    }
+  }
+}
