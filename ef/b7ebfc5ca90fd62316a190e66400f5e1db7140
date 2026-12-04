@@ -1,0 +1,41 @@
+extension/opampextension/registry_test.go
+  0cfd8b52516cd48a 8,269-519
+extension/opampextension/registry.go
+  0cfd8b52516cd48a 29,35,41,78-82,116,139-168,190-196,247-249,252-259,262-341
+extension/opampcustommessages/server_flags_test.go
+  h_8383f1bce7b34b 1-24,27-52
+  0cfd8b52516cd48a 25-26
+.chloggen/52776-opamp-server-flags.yaml
+  0cfd8b52516cd48a 1-6
+extension/opampextension/opamp_agent_test.go
+  0cfd8b52516cd48a 43,1350-1400
+extension/opampextension/go.mod
+  0cfd8b52516cd48a 139-140
+extension/opampextension/opamp_agent.go
+  0cfd8b52516cd48a 520-521
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "efb7ebfc5ca90fd62316a190e66400f5e1db7140",
+  "prompts": {
+    "0cfd8b52516cd48a": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "pleasant-knuckle",
+        "model": "unknown"
+      },
+      "human_author": "Juande Manjon",
+      "messages": [],
+      "total_additions": 510,
+      "total_deletions": 63,
+      "accepted_lines": 454,
+      "overriden_lines": 0
+    }
+  },
+  "humans": {
+    "h_8383f1bce7b34b": {
+      "author": "Juande Manjon"
+    }
+  }
+}
