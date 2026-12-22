@@ -1,0 +1,27 @@
+cmd/opampsupervisor/go.mod
+  6bb80926a1b9ffaa 7
+extension/opampextension/go.mod
+  6bb80926a1b9ffaa 8,109-110,115
+extension/opampcustommessages/go.mod
+  6bb80926a1b9ffaa 6,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "2074fc870e85ca855e2c28f82148b215a5159fd1",
+  "prompts": {
+    "6bb80926a1b9ffaa": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "sponge-crowley",
+        "model": "unknown"
+      },
+      "human_author": "Juande Manjon",
+      "messages": [],
+      "total_additions": 22,
+      "total_deletions": 24,
+      "accepted_lines": 7,
+      "overriden_lines": 0
+    }
+  }
+}
